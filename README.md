@@ -4,7 +4,7 @@
 
 개인 프로젝트 · 개발 진행 중 · Windows Excel 시험 배포본 공개
 
-**[실행 패키지 다운로드](https://github.com/hauovv/hr-policy-codex/releases/tag/v0.1.0-preview.20261207)** · **[실제 구현 포트폴리오 PDF](./docs/HR-Policy-Codex-Portfolio.pdf)** · [웹 UI 디자인 시안](https://hauovv.github.io/hr-policy-codex/)
+**[실행 패키지 다운로드](https://github.com/hauovv/hr-policy-codex/releases/tag/v0.1.0-preview.20261207)** · [웹 UI 디자인 시안](https://hauovv.github.io/hr-policy-codex/)
 
 ## 프로젝트 목적
 
